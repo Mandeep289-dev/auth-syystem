@@ -33,7 +33,7 @@ function RegisterPage() {
         }
 
         try {
-            const resCheckUser = await fetch("http://localhost:3000/api/usercheck", {
+            const resCheckUser = await fetch("/api/usercheck", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
@@ -48,7 +48,7 @@ function RegisterPage() {
                 return;
             }
 
-            const res = await fetch("http://localhost:3000/api/register", {
+            const res = await fetch("/api/register", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
