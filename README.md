@@ -3,7 +3,7 @@
 This project is a full-featured authentication system built with Next.js and MongoDB. It includes user registration, login functionality, and session management using NextAuth.js.
 
 ## Features
-
+ 
 - User registration
 - User login
 - Session management
