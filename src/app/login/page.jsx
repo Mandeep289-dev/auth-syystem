@@ -27,6 +27,8 @@ function LoginPage() {
                 email, password, redirect: false
             });
 
+            console.log(res);
+
             if (res.error) {
                 setError("Invalid credentials");
                 return;
@@ -71,7 +73,7 @@ function LoginPage() {
                         </button>
                     </form>
                     <p className='mt-4 text-center'>
-                        Don't have an account? <Link href="/register" className='text-blue-500 hover:underline'>Register</Link>
+                        Don&#39;t have an account? <Link href="/register" className='text-blue-500 hover:underline'>Register</Link>
                     </p>
                 </div>
             </div>
